@@ -15,6 +15,8 @@
 
 ClickMeter tracks your click rate in real time with no overhead. It counts every click straight from a low-level mouse hook, so nothing slips past — even rapid or injected bursts that browser-based testers miss. Track left, right, or middle clicks, alone or combined. Live CPS updates instantly, peak and session average stay visible, and a configurable history chart shows anywhere from the last 30 seconds up to your full session. Tiny binary, zero telemetry, entirely local.
 
+[![Watch on YouTube](https://img.youtube.com/vi/4ks6TYv3ozY/hqdefault.jpg)](https://www.youtube.com/watch?v=4ks6TYv3ozY)
+
 ## Features
 
 More packed in than it looks. Here are the highlights.
