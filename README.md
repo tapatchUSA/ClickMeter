@@ -2,7 +2,7 @@
 <h1 align="center">ClickMeter</h1>
 <p align="center"><b>Beats browser click tests. Real CPS, zero lag.</b></p>
 <p align="center">CPS Tracker · Windows 10/11 · x64 · ~4 MB · Free for personal use</p>
-<p align="center"><a href="https://github.com/tapatchUSA/ClickMeter/releases/latest"><b>⬇ Download ClickMeter 1.0.10</b></a> &nbsp;·&nbsp; <a href="https://tapatch.com/tools/clickmeter/">tapatch.com/tools/clickmeter</a></p>
+<p align="center"><a href="https://github.com/tapatchUSA/ClickMeter/releases/latest"><b>⬇ Download ClickMeter 1.1.0</b></a> &nbsp;·&nbsp; <a href="https://tapatch.com/tools/clickmeter/">tapatch.com/tools/clickmeter</a></p>
 
 <p align="center">
 <img src="screenshots/clickmeter-v1.0.5.png" alt="ClickMeter — Live clicks per second and session chart"><br>
@@ -42,18 +42,16 @@ The hook runs on its own dedicated thread and never steals keyboard focus, so it
 **🎨 Theme presets + custom**  
 Tapatch, Neon, Arctic, Ember, Void, and a full custom theme editor with live preview.
 
-## What's new in 1.0.10
+## What's new in 1.1.0
 
-- Same font and text sizes as the other TAPATCH apps
-- New UI size in Settings → Size and window: text, buttons and panels get bigger or smaller together (60–200%). Ctrl + and Ctrl − work too, Ctrl 0 goes back to 100%
-- The window opens where you left it, on the same screen and at the same size. Or pick Full screen under When the window opens
-- Startup window size is replaced by Size and window: ClickMeter now opens at the place and size you left it
+- Version 1.1.0. ClickMeter counts every click you make, but its own version number went 1.0.9, 1.0.10. We taught it to count
+- Nothing else changed: the new look, UI size and window settings from 1.0.10 are all still there
 
 Release notes for every version are on the [Releases](https://github.com/tapatchUSA/ClickMeter/releases) page and in [release-notes/](release-notes/).
 
 ## Install
 
-1. Download **ClickMeter-Setup-1.0.10.exe** from the [latest release](https://github.com/tapatchUSA/ClickMeter/releases/latest) or from [tapatch.com](https://tapatch.com/tools/clickmeter/).
+1. Download **ClickMeter-Setup-1.1.0.exe** from the [latest release](https://github.com/tapatchUSA/ClickMeter/releases/latest) or from [tapatch.com](https://tapatch.com/tools/clickmeter/).
 2. Run it. The installer and the app come in 10 languages.
 3. Accept the Terms of Service on first launch.
 
@@ -70,6 +68,7 @@ scoop install tapatch/clickmeter
 
 | Version | Released | Installer | VirusTotal | SHA-256 |
 |---|---|---|---|---|
+| [1.1.0](https://github.com/tapatchUSA/ClickMeter/releases/tag/v1.1.0) | 2026-11-27 | [ClickMeter-Setup-1.1.0.exe](https://github.com/tapatchUSA/ClickMeter/releases/download/v1.1.0/ClickMeter-Setup-1.1.0.exe) | [1 / 68](https://www.virustotal.com/gui/file/f0305bbe4b530cb93dae95211211333572560c8a46b16ef7b313b2ff3119ab32/detection) | `f0305bbe4b530cb9…` |
 | [1.0.10](https://github.com/tapatchUSA/ClickMeter/releases/tag/v1.0.10) | 2026-11-27 | [ClickMeter-Setup-1.0.10.exe](https://github.com/tapatchUSA/ClickMeter/releases/download/v1.0.10/ClickMeter-Setup-1.0.10.exe) | [1 / 68](https://www.virustotal.com/gui/file/14df8fbac7b628f082c6c6bfeb75ff59fc7c60ae078d9d2513d18a2490b85322/detection) | `14df8fbac7b628f0…` |
 | [1.0.9](https://github.com/tapatchUSA/ClickMeter/releases/tag/v1.0.9) | 2026-11-11 | [ClickMeter-Setup-1.0.9.exe](https://github.com/tapatchUSA/ClickMeter/releases/download/v1.0.9/ClickMeter-Setup-1.0.9.exe) | [1 / 70](https://www.virustotal.com/gui/file/0f1f5cfcbeda12111a89fbe5ded298e64003f2f33f3d30a6d7f89785630aff7a/detection) | `0f1f5cfcbeda1211…` |
 | [1.0.8](https://github.com/tapatchUSA/ClickMeter/releases/tag/v1.0.8) | 2026-11-07 | [ClickMeter-Setup-1.0.8.exe](https://github.com/tapatchUSA/ClickMeter/releases/download/v1.0.8/ClickMeter-Setup-1.0.8.exe) | [1 / 71](https://www.virustotal.com/gui/file/2f835278ac490645c2a91ec2ed200abb895f1332c60bf07cf5a7d5b0ed3f59b6/detection) | `2f835278ac490645…` |
@@ -84,11 +83,11 @@ scoop install tapatch/clickmeter
 
 ## Security
 
-Every installer is scanned on VirusTotal before release. ClickMeter 1.0.10: **1 / 68** engines flag it · [view report](https://www.virustotal.com/gui/file/14df8fbac7b628f082c6c6bfeb75ff59fc7c60ae078d9d2513d18a2490b85322/detection)
+Every installer is scanned on VirusTotal before release. ClickMeter 1.1.0: **1 / 68** engines flag it · [view report](https://www.virustotal.com/gui/file/f0305bbe4b530cb93dae95211211333572560c8a46b16ef7b313b2ff3119ab32/detection)
 
 **SHA-256**
 ```
-14df8fbac7b628f082c6c6bfeb75ff59fc7c60ae078d9d2513d18a2490b85322
+f0305bbe4b530cb93dae95211211333572560c8a46b16ef7b313b2ff3119ab32
 ```
 
 ## Built with
